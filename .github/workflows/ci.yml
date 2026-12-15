@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara826
+          ./bin/ara826 --version
+          python -m unittest discover -s tests -v
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          ./bin/ara826 demo
+          ./bin/ara826 grafico /tmp/ara826-grafico.svg
+          diff assets/grafico.svg /tmp/ara826-grafico.svg
