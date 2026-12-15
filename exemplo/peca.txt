@@ -1,0 +1,29 @@
+TITULO: A Última Sessão
+ATO I
+CENA 1 - A bilheteria
+[LUZ: meia-luz âmbar sobre a bilheteria]
+[SOM: sino da estação, ao longe]
+MARINA: O trem das seis já passou, Teo?
+TEO: Passou. E levou a minha carta junto.
+MARINA: Então a gente vende o último ingresso e fecha a porta.
+[Marina gira a placa para FECHADO.]
+CENA 2 - A sala de espera
+[LUZ: luz fria de janela, fim de tarde]
+LIA: Vocês viram um envelope azul por aqui?
+MARINA: Envelope azul? Só se for o do cartaz antigo.
+TEO: Eu vi. Estava debaixo do banco, perto da janela.
+LIA: Era a minha passagem. Sem ela, eu fico.
+ATO II
+CENA 1 - O palco vazio
+[LUZ: um único foco central, poeira no feixe]
+[SOM: piano desafinado, três notas]
+TEO: Se o trem não volta, a gente encena a partida.
+MARINA: Com que plateia, Teo? A sala está vazia.
+LIA: Comigo. Eu assisto. E depois eu conto lá fora.
+[Os três olham para a plateia.]
+CENA 2 - A partida encenada
+[LUZ: amanhecer dourado tomando o palco]
+[SOM: apito de trem, agora perto]
+MARINA: Senhores passageiros, última chamada!
+TEO: Bilhetes na mão, coração na janela.
+LIA: Eu vou. Nem que seja só até a próxima estação.
